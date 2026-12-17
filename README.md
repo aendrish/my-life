@@ -28,7 +28,7 @@
 ## 🤝 Связаться со мной
 
 - **GitHub**: [aendrish](https://github.com/aendrish)
-- **Email**: [email@example.com](mailto:email@example.com)
+- **Email**: [a.endrish@gmail.com](a.endrish@gmail.com)
 - **Телефон**: +7 (000) 000-00-00
 
 ### Заключение
