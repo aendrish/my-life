@@ -29,7 +29,7 @@
 
 - **GitHub**: [aendrish](https://github.com/aendrish)
 - **Email**: [a.endrish@gmail.com](a.endrish@gmail.com)
-- **Телефон**: +7 (000) 000-00-00
+- **Телефон**: +7 (911) 129-00-00
 
 ### Заключение
 
